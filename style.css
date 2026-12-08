@@ -1,0 +1,25 @@
+/*
+Theme Name: Deployment Theme
+Description: A clean, responsive WordPress theme.
+Version: 1.0.0
+Text Domain: deployment-theme
+*/
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	color: #222;
+	background: #fff;
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	line-height: 1.6;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+}
